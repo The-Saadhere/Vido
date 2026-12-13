@@ -34,9 +34,10 @@ export default function RootLayout({
       >
         <Script
           src="https://pixel-pin.vercel.app/widget.js"
-          data-project="8ma4hCtMnR"
+          data-project="pxXfTPsvRH"
           strategy="afterInteractive"
           data-api="https://pixelpin.onrender.com/api"
+         
         />
   <Script type="text/javascript" src="https://cdn.sitebrunch.com/sites/OV97DG.js" async data-site="OV97DG"/>
         <ProviderWrapper>
